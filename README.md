@@ -111,7 +111,7 @@ A simple yet powerful **Retrieval-Augmented Generation (RAG)** application that 
 
 ```
 ┌─────────────────────────────────────────────────────────┐
-│                    Next.js Frontend                      │
+│                    Next.js Frontend                     │
 │  ┌─────────────┐  ┌─────────────┐  ┌─────────────────┐  │
 │  │ Upload Docs │  │ Chat UI     │  │ Document List   │  │
 │  └─────────────┘  └─────────────┘  └─────────────────┘  │
@@ -120,17 +120,17 @@ A simple yet powerful **Retrieval-Augmented Generation (RAG)** application that 
                     API Routes
                            │
 ┌─────────────────────────────────────────────────────────┐
-│                    Backend Services                      │
+│                    Backend Services                     │
 │  ┌─────────────┐  ┌─────────────┐  ┌─────────────────┐  │
 │  │ Document    │  │ Embedding   │  │ RAG Query       │  │
 │  │ Processor   │  │ Service     │  │ Service         │  │
 │  └─────────────┘  └─────────────┘  └─────────────────┘  │
 └─────────────────────────────────────────────────────────┘
          │                 │                  │
-    ┌────┴────┐      ┌────┴────┐       ┌────┴────┐
-    │ Qdrant  │      │ Ollama  │       │ Ollama  │
-    │ (Docker)│      │ Embed   │       │ llama3.2│
-    └─────────┘      └─────────┘       └─────────┘
+    ┌────┴────┐       ┌────┴────┐        ┌────┴────┐
+    │ Qdrant  │       │ Ollama  │        │ Ollama  │
+    │ (Docker)│       │ Embed   │        │ llama3.2│
+    └─────────┘       └─────────┘        └─────────┘
 ```
 
 ---
@@ -180,11 +180,12 @@ simple_rag/
 ```
 
 This script automatically:
+
 1. ✅ Checks for pnpm, Docker, and Ollama
 2. 🦙 Pulls llama3.2 and nomic-embed-text models
 3. 🐳 Starts Qdrant via Docker Compose
 4. 📦 Installs npm dependencies
-5. 🚀 Launches the dev server at **http://localhost:3000**
+5. 🚀 Launches the dev server at **<http://localhost:3000>**
 
 ---
 
