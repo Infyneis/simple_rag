@@ -3,7 +3,7 @@
 </p>
 
 <h1 align="center">🧠 Simple RAG</h1>
-<h3 align="center">Chat with your documents using local AI <code>#6/365 - Year Coding Challenge</code></h3>
+<h3 align="center">Chat with your documents using local AI</h3>
 
 <p align="center">
   <em>A Retrieval-Augmented Generation app powered by Ollama and Qdrant</em>
@@ -34,7 +34,6 @@
 A simple yet powerful **Retrieval-Augmented Generation (RAG)** application that lets you chat with your documents. Upload PDFs, text files, or markdown documents and ask questions about their content. Everything runs **locally** on your machine - no data leaves your computer.
 
 <p align="center">
-  <img src="https://img.shields.io/badge/🚀_Year_Coding_Challenge-Project_%236-10B981?style=for-the-badge" alt="Year Coding Challenge" />
   <img src="https://img.shields.io/badge/📅_Completed-December_17,_2024-6EE7B7?style=for-the-badge" alt="Completed" />
   <img src="https://img.shields.io/badge/🔒_Privacy-100%25_Local-8B5CF6?style=for-the-badge" alt="Local" />
 </p>
